@@ -1,13 +1,13 @@
 
-EX-1 Developing a Simple Webserver
+# EX-1 Developing a Simple Webserver
 
-Date:
+Date:1/12/2026
 
-AIM:
+### AIM:
 
 To develop a simple webserver to serve html pages and display the Windows Specifications of your Laptop.
 
-DESIGN STEPS:
+### DESIGN STEPS:
 
 Step 1:
 HTML content creation.
@@ -39,7 +39,7 @@ Start the server script and check for errors.
 Step 10:
 Open a browser and navigate to http://127.0.0.1:8000 (or the assigned port).
 
-PROGRAM:
+### PROGRAM:
 ```html
 <!--index.html-->
 
@@ -102,9 +102,9 @@ with socketserver.TCPServer(("", PORT), MyHandler) as server:
     print("Server started at http://127.0.0.1:8000")
     server.serve_forever()
 ```
-OUTPUT:
+### OUTPUT:
 <img width="1920" height="1080" alt="Screenshot (36)" src="https://github.com/user-attachments/assets/2fef9ff3-4629-458c-991f-75cf83640a46" />
 
-RESULT:
+### RESULT:
 
 The program for implementing simple webserver is executed successfully.
